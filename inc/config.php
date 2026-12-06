@@ -881,7 +881,7 @@
 	$config['minimum_copy_resize'] = false;
 
 	// Maximum image upload size in bytes.
-	$config['max_filesize'] = 10 * 1024 * 1024; // 10MB
+	$config['max_filesize'] = 20 * 1024 * 1024; // 10MB
 	// Maximum image dimensions.
 	$config['max_width'] = 10000;
 	$config['max_height'] = $config['max_width'];
@@ -892,7 +892,7 @@
 	$config['image_reject_repost_in_thread'] = false;
 
 	// Display the aspect ratio of uploaded files.
-	$config['show_ratio'] = false;
+	$config['show_ratio'] = true;
 	// Display the file's original filename.
 	$config['show_filename'] = true;
 
@@ -944,7 +944,7 @@
 	// Maximum amount of threads to display per page.
 	$config['threads_per_page'] = 10;
 	// Maximum number of pages. Content past the last page is automatically purged.
-	$config['max_pages'] = 10;
+	$config['max_pages'] = 50;
 	// Replies to show per thread on the board index page.
 	$config['threads_preview'] = 5;
 	// Same as above, but for stickied threads.
@@ -1605,11 +1605,11 @@
 	//$config['custom_capcode']['Custom'] ='<span class="capcode" style="color:lightgreen;font-style:italic;font-weight:bold"> ## %s</span>';
 
 	// "## Mod" makes everything purple, including the name and tripcode:
-	//$config['custom_capcode']['Mod'] = array(
-	//	'<span class="capcode" style="color:purple"> ## %s</span>',
-	//	'color:purple', // Change name style; optional
-	//	'color:purple' // Change tripcode style; optional
-	//);
+	$config['custom_capcode']['Mod'] = array(
+		'<span class="capcode" style="color:purple"> ## %s</span>',
+		'color:purple', // Change name style; optional
+		'color:purple' // Change tripcode style; optional
+	);
 
 	// "## Admin" makes everything red and bold, including the name and tripcode:
 	//$config['custom_capcode']['Admin'] = array(
@@ -1619,7 +1619,7 @@
 	//);
 
 	// Enable the moving of single replies
-	$config['move_replies'] = false;
+	$config['move_replies'] = true;
 
 /*
  * ====================
