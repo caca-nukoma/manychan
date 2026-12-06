@@ -2051,3 +2051,5 @@
 
 	// Whether to append domain names to IP cloaks
 	$config['ipcrypt_dns'] = false;
+
+	$config['manychan_version'] = '0.1';
